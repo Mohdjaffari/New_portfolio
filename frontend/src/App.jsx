@@ -16,6 +16,7 @@ import InputFocusMode from "./components/layout/InputFocusMode";
 import ErrorBoundary from "./components/layout/ErrorBoundary";
 import { AuthProvider } from "./admin/AuthContext";
 import ProtectedRoute, { AuthLoadingScreen } from "./admin/ProtectedRoute";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const AdminWorkspace = lazy(() => import("./admin/AdminWorkspace"));
 const adminPage = (name) => lazy(() => import("./admin/AdminPageRoutes").then((module) => ({ default: module[name] })));
@@ -70,6 +71,7 @@ export default function App() {
           </BrowserRouter>
         </AuthProvider>
       </QueryClientProvider>
+      <SpeedInsights />
     </ErrorBoundary>
   );
 }
