@@ -1,0 +1,129 @@
+.aw-shell {
+  --aw-bg: #080b14;
+  --aw-panel: #111727;
+  --aw-line: #293248;
+  --aw-text: #f5f7ff;
+  --aw-muted: #a2acc1;
+  --aw-accent: #a99cff;
+  color-scheme: dark;
+  background: var(--aw-bg);
+  color: var(--aw-text);
+}
+.aw-shell .aw-sidebar { background: #101525; border-color: var(--aw-line); }
+.aw-shell .aw-brand-icon { background: #29264b; color: #c5baff; border-color: #49406e; border-radius: 11px; }
+.aw-shell .aw-brand strong { color: var(--aw-text); }
+.aw-shell .aw-brand small, .aw-shell .aw-nav-label { color: var(--aw-muted); }
+.aw-shell .aw-nav-item, .aw-shell .aw-back { color: var(--aw-muted); }
+.aw-shell .aw-nav-item:hover, .aw-shell .aw-back:hover { background: #1b2339; color: var(--aw-text); }
+.aw-shell .aw-nav-item.selected { background: #29264b; border-color: #433b6c; color: #d1c7ff; }
+.aw-shell .aw-sidebar-close, .aw-shell .aw-icon-button, .aw-shell .aw-secondary {
+  background: #1a2339; color: var(--aw-text); border-color: var(--aw-line);
+}
+.aw-shell .aw-primary { background: #a99cff; color: #14142a; border-color: #a99cff; }
+.aw-shell .aw-primary:hover { background: #c1b7ff; }
+.aw-shell .aw-panel { background: var(--aw-panel); }
+.aw-shell .aw-stat { background: linear-gradient(145deg, #1d2540, #111727); color: var(--aw-text); border-color: var(--aw-line); }
+.aw-shell .aw-stat-icon { color: #bdb0ff; background: #29264b; border-color: #453b70; }
+.aw-shell .aw-stat-arrow, .aw-shell .aw-collection > svg:last-child { color: var(--aw-muted); }
+.aw-shell .aw-collection { color: var(--aw-text); }
+.aw-shell .aw-search, .aw-shell .aw-field input, .aw-shell .aw-field textarea, .aw-shell .aw-field select {
+  background: #0c1221; border-color: var(--aw-line); color: var(--aw-text);
+}
+.aw-shell .aw-badge, .aw-shell .aw-notice { background: #29264b; color: #d1c7ff; border-color: #483e73; }
+.aw-shell .aw-notice button { color: #d1c7ff; }
+.aw-shell .aw-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(580px, calc(100vw - 28px));
+  max-width: none;
+  max-height: min(88dvh, 850px);
+  overflow: auto;
+  background: #151c30;
+  color: var(--aw-text);
+  border: 1px solid #39415b;
+  border-radius: 19px;
+  box-shadow: 0 24px 85px #0008;
+}
+.aw-shell .aw-dialog::backdrop { background: #050812b8; backdrop-filter: blur(4px); }
+.aw-shell .aw-dialog-head, .aw-shell .aw-dialog-actions { background: #151c30; position: sticky; z-index: 1; }
+.aw-shell .aw-dialog-head { top: 0; }
+.aw-shell .aw-dialog-actions { bottom: 0; }
+.aw-shell .aw-footnote { color: var(--aw-muted); }
+.aw-shell .aw-kicker { color: var(--aw-accent); }
+.aw-shell .ast-topbar { background: #0e1424ed; border-color: var(--aw-line); }
+.aw-shell .ast-search { background: #171f34; color: var(--aw-muted); border-color: var(--aw-line); }
+.aw-shell .ast-search input { color: var(--aw-text); }
+.aw-shell .ast-clock strong, .aw-shell .ast-account, .aw-shell .ast-context { color: var(--aw-text); }
+.aw-shell .ast-clock span, .aw-shell .ast-account small { color: var(--aw-muted); }
+.aw-shell .ast-account { border-color: var(--aw-line); }
+.aw-shell .ast-avatar { background: #302953; color: #c7baff; }
+.aw-shell .ast-menu { color: var(--aw-muted); }
+.aw-shell .ast-results { background: #171f34; border-color: var(--aw-line); }
+.aw-shell .ast-results button { color: var(--aw-text); }
+.aw-shell .ast-results button:hover { background: #29264b; }
+.aw-shell .pp-banner { background: var(--aw-panel); border-color: var(--aw-line); }
+.aw-shell .pp-cover {
+  background: radial-gradient(ellipse at 75% 15%, #246cb889, transparent 44%),
+    radial-gradient(ellipse at 20% 90%, #7959edb0, transparent 52%),
+    linear-gradient(110deg, #29234d, #263867 55%, #16364b);
+}
+.aw-shell .pp-profile-avatar {
+  position: relative;
+  overflow: visible;
+  border-color: var(--aw-panel);
+  background: linear-gradient(145deg, #624bb3, #386a9d);
+  color: white;
+  font-size: 25px;
+  font-weight: 700;
+}
+.pp-profile-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 13px; }
+.pp-camera {
+  position: absolute;
+  right: -4px;
+  bottom: -3px;
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  border: 2px solid var(--aw-panel);
+  border-radius: 50%;
+  background: #a99cff;
+  color: #17152a;
+}
+.pp-banner-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.aw-shell .pp-profile-identity h2, .aw-shell .pp-settings-heading h1,
+.aw-shell .pp-card-head h2, .aw-shell .pp-record-title h3, .aw-shell .pp-details dd { color: var(--aw-text); }
+.aw-shell .pp-profile-identity p, .aw-shell .pp-breadcrumb, .aw-shell .pp-card-head p,
+.aw-shell .pp-muted, .aw-shell .pp-details dt { color: var(--aw-muted); }
+.aw-shell .pp-banner-edit, .aw-shell .pp-refresh, .aw-shell .pp-edit-button {
+  color: var(--aw-text); background: #1b2338; border-color: #34405a;
+}
+.aw-shell .pp-banner-edit:hover, .aw-shell .pp-refresh:hover, .aw-shell .pp-edit-button:hover { background: #292b48; }
+.aw-shell .pp-tabs, .aw-shell .pp-settings-list, .aw-shell .pp-detail-item, .aw-shell .pp-edit-item {
+  background: var(--aw-panel); border-color: var(--aw-line);
+}
+.aw-shell .pp-setting-row { border-color: var(--aw-line); }
+.aw-shell .pp-tabs a { color: var(--aw-muted); }
+.aw-shell .pp-tabs a:hover, .aw-shell .pp-tabs a:focus-visible { background: #29264b; color: #d1c7ff; }
+.aw-shell .pp-row-icon, .aw-shell .pp-record-number, .aw-shell .pp-tags span {
+  background: #29264b; color: #c9bdff; border-color: #453b70;
+}
+.aw-shell .pp-error { color: #ffabb4; }
+.pp-upload {
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  padding: 25px 14px;
+  border: 1px dashed #635b91;
+  border-radius: 13px;
+  background: #1d2340;
+  color: #c7bdff;
+  cursor: pointer;
+  text-align: center;
+}
+.pp-upload img { width: 110px; height: 110px; object-fit: cover; border-radius: 16px; }
+.pp-upload strong { font-size: 14px; overflow-wrap: anywhere; }
+.pp-upload span { color: var(--aw-muted); font-size: 12px; }
+.pp-upload input { max-width: 100%; font-size: 12px; color: var(--aw-muted); }
+.pp-upload input::file-selector-button { border: 1px solid #504872; border-radius: 7px; background: #302951; color: #e5deff; padding: 6px 9px; cursor: pointer; }

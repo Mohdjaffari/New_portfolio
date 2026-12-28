@@ -1,0 +1,66 @@
+.auth-gate {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 70% 10%, rgba(169, 156, 255, 0.14), transparent 45%),
+    radial-gradient(ellipse at 20% 90%, rgba(56, 114, 184, 0.14), transparent 45%),
+    #080b14;
+  color: #f4f5ff;
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+}
+
+.auth-gate-card {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  width: min(360px, 100%);
+  padding: 32px 28px;
+  border: 1px solid #293248;
+  border-radius: 18px;
+  background: #111727;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+
+.auth-gate-badge {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid #49406e;
+  border-radius: 14px;
+  background: #29264b;
+  color: #c5baff;
+}
+
+.auth-gate-card strong {
+  font-size: 16px;
+  letter-spacing: -0.02em;
+}
+
+.auth-gate-card p {
+  margin: 0;
+  color: #a2acc1;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.auth-gate-spinner {
+  color: #a99cff;
+  animation: auth-spin 0.9s linear infinite;
+}
+
+@keyframes auth-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-gate-spinner {
+    animation: none;
+  }
+}
+

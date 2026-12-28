@@ -1,0 +1,14 @@
+.sidebar-account-actions {
+  display: grid; gap: 7px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--aw-line);
+}
+.sidebar-portfolio-link, .sidebar-logout {
+  display: flex; align-items: center; gap: 10px; width: 100%; padding: 11px 12px;
+  border-radius: 10px; border: 1px solid transparent; font: inherit; font-size: 13px; font-weight: 600;
+  text-decoration: none; text-align: left;
+}
+.sidebar-portfolio-link { justify-content: space-between; color: var(--aw-muted); }
+.sidebar-portfolio-link:hover { background: #1b2339; color: var(--aw-text); }
+.sidebar-logout { color: #ffb5c8; background: #302032; border-color: #543249; cursor: pointer; }
+.sidebar-logout:hover:not(:disabled) { background: #44283a; border-color: #88516a; }
+.sidebar-logout:disabled { opacity: .6; cursor: not-allowed; }
+@media (max-width: 850px) { .aw-sidebar { width: min(280px, 85vw); } }

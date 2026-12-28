@@ -1,0 +1,47 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Keep pointer clicks visually quiet while retaining keyboard focus indicators. */
+html[data-input-mode="pointer"] :is(input, textarea, select):focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+html[data-input-mode="pointer"] :is(.blogs-search, .ast-search, .inbox-search, .inbox-signin-field):has(:is(input, textarea, select):focus) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Hide scrollbars visually on all forms, form dialogs, and textareas while preserving scroll behavior. */
+:is(
+  form,
+  dialog,
+  textarea,
+  .aw-dialog,
+  .aw-dialog-fields,
+  .cert-form,
+  .cert-form-body,
+  .cert-modal,
+  .inbox-signin
+) {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+:is(
+  form,
+  dialog,
+  textarea,
+  .aw-dialog,
+  .aw-dialog-fields,
+  .cert-form,
+  .cert-form-body,
+  .cert-modal,
+  .inbox-signin
+)::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}

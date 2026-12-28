@@ -1,0 +1,24 @@
+.blog-engagement {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+  color: #a9b4ca; font-size: 12px;
+}
+.blog-card > .blog-engagement { padding: 12px 20px 17px; border-top: 1px solid #28283d; }
+.blogs-page .blog-card { display: flex; flex-direction: column; }
+.blogs-page .blog-card-link { height: auto; flex: 1; }
+.blogs-featured-content > .blog-engagement { margin-top: 16px; }
+.blog-engagement-views, .blog-engagement button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 32px; white-space: nowrap;
+}
+.blog-engagement-views { padding-right: 4px; }
+.blog-engagement-views svg { color: #a99aff; }
+.blog-engagement button {
+  border: 1px solid #38334f; border-radius: 9px; padding: 6px 10px;
+  background: #171827; color: #d5d0f3; font: inherit; cursor: pointer;
+}
+.blog-engagement button:hover { border-color: #8875da; background: #24203c; }
+.blog-engagement button[aria-pressed="true"] { color: #ff96b9; border-color: #803952; background: #301b2b; }
+.blog-engagement button:disabled { opacity: .6; cursor: not-allowed; }
+.blog-engagement button:focus-visible, .related-card-link:focus-visible { outline: 2px solid #b9a9ff; outline-offset: 3px; }
+.blog-share-status { flex-basis: 100%; font-size: 12px; color: #c4baff; }
+.blog-share-status input { width: 100%; background: #171827; color: #eee; border: 1px solid #38334f; }

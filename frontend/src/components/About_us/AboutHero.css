@@ -1,0 +1,261 @@
+
+/* About section */
+
+.about-section {
+  position: relative;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: clamp(36px, 6vw, 76px);
+}
+
+/* Profile card */
+
+.about-visual {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(24px, 3vw, 36px);
+  border-radius: 26px;
+  background:
+    radial-gradient(
+      circle at 85% 12%,
+      rgba(123, 103, 255, 0.2),
+      transparent 38%
+    ),
+    linear-gradient(
+      145deg,
+      rgba(23, 29, 49, 0.9),
+      rgba(12, 17, 31, 0.78)
+    );
+  transition:
+    border-color 250ms ease,
+    box-shadow 250ms ease,
+    transform 250ms ease;
+}
+
+.about-visual:hover {
+  border-color: rgba(160, 146, 255, 0.28);
+  box-shadow: 0 28px 80px rgba(64, 52, 140, 0.17);
+  transform: translateY(-4px);
+}
+
+.about-visual-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #aeb8ce;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+.about-profile-mark { display: grid; width: 34px; height: 34px; flex: 0 0 auto; place-items: center; border-radius: 11px; background: linear-gradient(145deg, rgba(169, 156, 255, 0.2), rgba(102, 193, 231, 0.12)); color: #e5e1ff; font-size: 0.69rem; font-weight: 800; letter-spacing: -0.04em; }
+.about-profile-status { margin-left: auto; padding: 6px 9px; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 999px; background: rgba(255, 255, 255, 0.035); color: #a9b4ca; font-size: 0.56rem; letter-spacing: 0.1em; white-space: nowrap; }
+.about-profile-content { display: grid; grid-template-columns: minmax(135px, 0.8fr) minmax(0, 1.2fr); align-items: center; gap: clamp(17px, 2.4vw, 27px); margin-top: 23px; }
+.about-portrait {
+  position: relative;
+  width: 100%;
+  height: clamp(190px, 25vh, 235px);
+  overflow: hidden;
+  border-radius: 17px 17px 5px 17px;
+  background: linear-gradient(120deg, #151b2c, #25223d 72%, #151d2d);
+  isolation: isolate;
+}
+.about-portrait::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(9, 13, 23, 0.2), transparent 42%), linear-gradient(0deg, rgba(9, 13, 23, 0.35), transparent 42%);
+  content: "";
+  pointer-events: none;
+}
+.about-portrait-index { position: absolute; z-index: 1; bottom: 11px; left: 12px; color: rgba(238, 238, 255, 0.78); font-size: 0.52rem; font-weight: 700; letter-spacing: 0.15em; }
+.about-portrait img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 100% 26%;
+  transform: scale(1.8);
+  transform-origin: right center;
+  filter: saturate(0.94) contrast(1.05);
+  transition: transform 600ms cubic-bezier(0.2, 0.75, 0.25, 1), filter 450ms ease;
+}
+.about-visual:hover .about-portrait img { transform: scale(1.84); filter: saturate(1) contrast(1.05); }
+.about-visual .about-portrait img, .about-visual:hover .about-portrait img { transform: none; object-position: center; }
+.about-portrait-placeholder { display: grid; place-items: center; width: 100%; height: 100%; color: #b6a8ff; }
+
+.about-card-label {
+  color: #a99cff;
+  font-size: 0.58rem;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+}
+
+.about-visual .about-profile-copy h3 {
+  max-width: 320px;
+  margin: 10px 0 9px;
+  font-size: clamp(1.28rem, 2.1vw, 1.68rem);
+  line-height: 1.22;
+  letter-spacing: -0.05em;
+}
+
+.about-profile-copy > p {
+  max-width: 310px;
+  margin: 0;
+  color: #a0abc0;
+  font-size: 0.78rem;
+  line-height: 1.75;
+}
+
+.about-visual .about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 23px;
+  padding-top: 19px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.about-stats div {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.about-stats strong {
+  font-size: 0.9rem;
+  color: #f2f4ff;
+}
+
+.about-stats span {
+  color: #929db5;
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+/* About content */
+
+.about-content {
+  min-width: 0;
+}
+
+.about-content h2 {
+  margin: 0 0 23px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 1.17;
+  letter-spacing: -0.055em;
+  font-weight: 750;
+}
+
+.about-content > p {
+  margin: 0 0 17px;
+  font-size: 0.96rem;
+  line-height: 1.9;
+}
+
+.about-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 24px;
+}
+
+.about-highlights span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #c2cbe0;
+  font-size: 0.81rem;
+}
+
+.about-highlights svg {
+  flex-shrink: 0;
+  color: #a99cff;
+}
+
+.about-cta {
+  margin-top: 27px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 38px;
+  }
+
+  .about-visual {
+    max-width: 620px;
+    width: 100%;
+  }
+
+  .about-content {
+    max-width: 680px;
+  }
+}
+
+@media (max-width: 680px) {
+  .about-grid {
+    gap: 30px;
+  }
+
+  .about-visual {
+    padding: 24px;
+    border-radius: 22px;
+  }
+
+  .about-profile-content { gap: 17px; margin-top: 20px; }
+  .about-portrait { height: 190px; }
+  .about-visual .about-profile-copy h3 { font-size: clamp(1.22rem, 4vw, 1.55rem); }
+  .about-profile-copy > p { font-size: 0.75rem; }
+
+  .about-visual .about-stats {
+    gap: 8px;
+  }
+
+  .about-stats strong {
+    font-size: 0.82rem;
+  }
+
+  .about-stats span {
+    font-size: 0.68rem;
+  }
+
+  .about-content h2 {
+    font-size: clamp(1.9rem, 8vw, 2.55rem);
+  }
+
+  .about-content > p {
+    font-size: 0.91rem;
+  }
+
+  .about-highlights {
+    flex-direction: column;
+    gap: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-profile-content { grid-template-columns: minmax(0, 1fr); gap: 17px; }
+  .about-portrait { height: 205px; }
+  .about-portrait img { transform: scale(1.9); }
+  .about-visual:hover .about-portrait img { transform: scale(1.94); }
+  .about-visual .about-profile-copy h3 { max-width: 100%; }
+  .about-profile-copy > p { max-width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-visual {
+    transition: none;
+  }
+
+  .about-visual:hover {
+    transform: none;
+  }
+}

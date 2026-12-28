@@ -1,0 +1,111 @@
+.login-page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at 72% 8%, rgba(169, 156, 255, 0.14), transparent 44%),
+    radial-gradient(ellipse at 18% 92%, rgba(52, 118, 196, 0.14), transparent 48%),
+    #080b14;
+  color: #f4f5ff;
+  font-family: Inter, "Segoe UI", system-ui, sans-serif;
+}
+
+.login-page-header,
+.login-page-footer {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.login-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 22px 0;
+  border-bottom: 1px solid #263049;
+}
+
+.login-page-brand,
+.login-page-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+}
+
+.login-page-brand {
+  color: #f4f5ff;
+  font-size: 17px;
+  letter-spacing: -0.035em;
+}
+
+.login-page-brand span {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #555582;
+  border-radius: 11px;
+  background: #2b294d;
+  color: #d0c7ff;
+}
+
+.login-page-back {
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: #c4cde0;
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.login-page-back:hover {
+  border-color: #2f3a54;
+  background: #141c30;
+  color: #ffffff;
+}
+
+.login-page-content {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 24px 0;
+}
+
+.login-page-content .inbox-signin-panel {
+  margin: 0 auto;
+}
+
+.login-page-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 18px 0;
+  border-top: 1px solid #263049;
+  color: #8f9db6;
+  font-size: 12px;
+}
+
+.login-page :is(a, button, input):focus-visible {
+  outline: 2px solid #bcb1ff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+  .login-page-header,
+  .login-page-footer {
+    width: calc(100% - 32px);
+  }
+
+  .login-page-header {
+    flex-wrap: wrap;
+    padding: 16px 0;
+  }
+
+  .login-page-content {
+    padding: 18px 0;
+  }
+}

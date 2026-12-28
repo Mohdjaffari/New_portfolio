@@ -1,0 +1,20 @@
+.project-details-dialog { width: min(720px, calc(100vw - 32px)); max-height: 88vh; overflow: auto; box-sizing: border-box; padding: 24px; border: 1px solid #39354f; border-radius: 20px; background: #111421; color: #f5f7ff; }
+.project-details-dialog::backdrop { background: #050610b8; backdrop-filter: blur(4px); }
+.project-details-dialog header, .project-details-stats, .project-details-gallery > div { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.project-details-dialog header span { font-size: 11px; letter-spacing: .15em; color: #b5a5ff; }
+.project-details-dialog h2 { margin: 4px 0 14px; }
+.project-details-dialog button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #39354f; border-radius: 9px; background: #201d34; color: #ded8ff; padding: 8px 12px; cursor: pointer; font: inherit; }
+.project-details-dialog button:disabled { opacity: .55; cursor: not-allowed; }
+.project-details-gallery { position: relative; border-radius: 13px; overflow: hidden; background: #191a2c; }
+.project-details-gallery img { width: 100%; max-height: 340px; object-fit: contain; display: block; }
+.project-details-gallery > div { justify-content: center; padding: 8px; }
+.project-details-dialog p { color: #aeb9ce; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+.project-details-stats { flex-wrap: wrap; justify-content: start; padding: 12px 0; border-block: 1px solid #292940; font-size: 13px; }
+.project-details-stats span { display: inline-flex; align-items: center; gap: 5px; }
+.project-details-stats button[aria-pressed="true"] { color: #ff91b8; }
+.project-details-discussion form, .project-details-discussion label { display: grid; gap: 8px; }
+.project-details-discussion form { gap: 12px; }
+.project-details-discussion form button { justify-self: start; }
+.project-details-discussion input, .project-details-discussion textarea { box-sizing: border-box; width: 100%; padding: 10px; border: 1px solid #39354f; border-radius: 8px; background: #0a0c17; color: #f5f7ff; font: inherit; }
+.project-details-discussion article { border-top: 1px solid #292940; margin-top: 16px; padding-top: 12px; }
+.project-details-discussion small { display: block; color: #aeb9ce; }

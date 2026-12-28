@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Portfolio Studio">
+  <defs>
+    <!-- Primary midnight navy surface matching the portfolio theme -->
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b2244" />
+      <stop offset="52%" stop-color="#0f1529" />
+      <stop offset="100%" stop-color="#070a14" />
+    </linearGradient>
+
+    <!-- Soft ambient orbs mirroring the hero backdrop -->
+    <radialGradient id="orbViolet" cx="18%" cy="14%" r="60%">
+      <stop offset="0%" stop-color="#a99cff" stop-opacity="0.48" />
+      <stop offset="60%" stop-color="#7c6cff" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0f1529" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="orbCyan" cx="88%" cy="90%" r="58%">
+      <stop offset="0%" stop-color="#70c9ff" stop-opacity="0.38" />
+      <stop offset="62%" stop-color="#3a86ff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#070a14" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Precision outer border stroke -->
+    <linearGradient id="ring" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c6bdff" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#4e5885" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#70c9ff" stop-opacity="0.65" />
+    </linearGradient>
+
+    <!-- Top glass sheen -->
+    <linearGradient id="sheen" x1="32" y1="3" x2="32" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Signature violet-to-cyan gradient accent (matching navbar active indicator) -->
+    <linearGradient id="accentGrad" x1="28" y1="18" x2="36" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b9adff" />
+      <stop offset="55%" stop-color="#8faeff" />
+      <stop offset="100%" stop-color="#70c9ff" />
+    </linearGradient>
+
+    <!-- Subtle bright metallic gradient for brackets -->
+    <linearGradient id="bracketGrad" x1="12" y1="22" x2="52" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8f9ff" />
+      <stop offset="100%" stop-color="#d8d4ff" />
+    </linearGradient>
+
+    <clipPath id="squircleClip">
+      <rect x="2" y="2" width="60" height="60" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+
+  <!-- Clipped rounded squircle base -->
+  <g clip-path="url(#squircleClip)">
+    <rect x="2" y="2" width="60" height="60" fill="url(#bg)" />
+    <rect x="2" y="2" width="60" height="60" fill="url(#orbViolet)" />
+    <rect x="2" y="2" width="60" height="60" fill="url(#orbCyan)" />
+
+    <!-- Subtle precision grid accent echoing hero grid -->
+    <path d="M2 21 H62 M2 43 H62 M21 2 V62 M43 2 V62" stroke="#a99cff" stroke-opacity="0.06" stroke-width="1" />
+
+    <!-- Top glass reflection -->
+    <path d="M2 2 H62 V24 Q32 34 2 24 Z" fill="url(#sheen)" />
+  </g>
+
+  <!-- Precision gradient border -->
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" ry="15.25" fill="none" stroke="url(#ring)" stroke-width="1.5" />
+
+  <!-- Soft depth shadow layer under code mark (no filter quirks across browsers) -->
+  <g fill="none" stroke="#04060e" stroke-opacity="0.55" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0, 1.5)">
+    <path d="M23 23 L13 32 L23 41" />
+    <path d="M41 23 L51 32 L41 41" />
+    <path d="M36 18.5 L28 45.5" />
+  </g>
+
+  <!-- Main geometric brackets (< >) -->
+  <g fill="none" stroke="url(#bracketGrad)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 23 L13 32 L23 41" />
+    <path d="M41 23 L51 32 L41 41" />
+  </g>
+
+  <!-- Signature violet-to-cyan diagonal slash (/) -->
+  <path d="M36 18.5 L28 45.5" fill="none" stroke="url(#accentGrad)" stroke-width="4.4" stroke-linecap="round" />
+
+  <!-- Minimal top-right accent node -->
+  <circle cx="49" cy="15" r="2.6" fill="#70c9ff" fill-opacity="0.95" />
+  <circle cx="49" cy="15" r="4.6" fill="#70c9ff" fill-opacity="0.22" />
+</svg>
