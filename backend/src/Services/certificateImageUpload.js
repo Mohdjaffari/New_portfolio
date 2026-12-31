@@ -1,5 +1,5 @@
 import { randomUUID } from "node:crypto";
-import { mkdir, unlink, writeFile } from "node:fs/promises";
+import { saveMedia, deleteMedia } from "./mediaStorage.js";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import multer from "multer";
@@ -11,7 +11,6 @@ export const certificatesUploadDirectory = path.resolve(
 );
 const prefix = "/uploads/certificates/";
 
-await mkdir(certificatesUploadDirectory, { recursive: true });
 
 const allowedMimeTypes = new Set([
   "image/jpeg",
@@ -84,20 +83,11 @@ export async function storeCertificateImage(file) {
       error: "Unsupported or corrupted image file. Upload a valid JPG, PNG, WebP, or GIF.",
     };
   }
-  await mkdir(certificatesUploadDirectory, { recursive: true });
   const filename = `${randomUUID()}.${extension}`;
-  const destination = path.join(certificatesUploadDirectory, filename);
-  await writeFile(destination, file.buffer, { flag: "wx" });
-  return { path: prefix + filename, filename, destination };
+  const key = await saveMedia("certificates", filename, file.buffer);
+  return { path: key, filename };
 }
 
 export async function removeCertificateImage(url) {
-  if (typeof url !== "string" || !url.startsWith(prefix)) return;
-  const filename = url.slice(prefix.length);
-  if (!/^[a-f0-9-]{36}\.(png|jpg|webp|gif)$/.test(filename)) return;
-  await unlink(path.join(certificatesUploadDirectory, filename)).catch((error) => {
-    if (error.code !== "ENOENT") {
-      console.warn("Could not remove certificate image:", error.message);
-    }
-  });
+  if (typeof url === "string" && url.startsWith(prefix)) await deleteMedia(url);
 }

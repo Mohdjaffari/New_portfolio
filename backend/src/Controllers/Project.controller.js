@@ -1,20 +1,12 @@
 import mongoose from "mongoose";
-import fs from "node:fs/promises";
-import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { deleteMedia } from "../Services/mediaStorage.js";
 import Project from "../Models/Projects.js";
 import ProjectCategory from "../Models/ProjectCategoryes.js";
 import { ProjectEngagement, ProjectComment } from "../Models/ProjectEngagement.js";
 
-const directory = fileURLToPath(new URL("../../uploads/projects/", import.meta.url));
 const uploads = (req) => req.files || [];
 const storedPath = (file) => `/uploads/projects/${file.filename}`;
-async function removeStored(image) {
-  if (typeof image !== "string" || !/^\/uploads\/projects\/[a-f0-9-]{36}\.(jpg|jpeg|png|webp|gif)$/i.test(image)) return;
-  await fs.unlink(path.join(directory, path.basename(image))).catch((error) => {
-    if (error.code !== "ENOENT") console.warn("Could not remove project image:", error.message);
-  });
-}
+const removeStored = deleteMedia;
 async function discard(req) {
   await Promise.all(uploads(req).map((file) => removeStored(storedPath(file))));
 }

@@ -102,6 +102,8 @@ npm run dev
 
 ## Deployment Guide
 
+For a backend hosted on Vercel, follow [the Vercel backend guide](./backend/VERCEL.md). Deploy `backend` and `frontend` as separate projects.
+
 ### Backend (Render / Railway)
 1. Deploy `backend/` using the included [`render.yaml`](./render.yaml) blueprint (or configure **Root Directory:** `backend`, **Build:** `npm install`, **Start:** `npm start`, **Health Check:** `/api/health`).
 2. Set environment variables:
